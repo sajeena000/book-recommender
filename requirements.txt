@@ -1,0 +1,9 @@
+pandas
+numpy
+gradio
+langchain
+langchain-community
+langchain-chroma
+huggingface_hub
+python-dotenv
+openai
